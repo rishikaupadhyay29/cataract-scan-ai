@@ -14,7 +14,7 @@ A mobile-first AI-powered diagnostic platform for early-stage cataract detection
 
 ## 🚀 Live Demo
 
-Access the app at: [Your GitHub Pages URL will be here]
+Access the app at:  https://rishikaupadhyay29.github.io/cataract-scan-ai/
 
 ## 💻 How to Use
 
